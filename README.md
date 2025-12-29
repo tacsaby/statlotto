@@ -1,0 +1,2 @@
+# statlotto
+statistical lottery 
